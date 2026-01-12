@@ -28,13 +28,17 @@
 
 ## Media
 - Gameplay Video 
-![](https://www.youtube.com/watch?v=VIDEO_ID)
-- 점프 차단 
-![](Sample-Scenes/images/blockjump.gif)
+  ![](https://youtu.be/bm0cqBL6IO0)
+
+- 점프 차단
+  ![](Sample-Scenes/images/blockjump.gif)
+
 - 이동 차단 
-![](Sample-Scenes/images/blockmove.gif)
+  ![](Sample-Scenes/images/blockmove.gif)
+
 - 이속 변경 
-![](Sample-Scenes/images/movespeed.gif)
+  ![](Sample-Scenes/images/movespeed.gif)
+
 
 
 
