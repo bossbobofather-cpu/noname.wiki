@@ -27,10 +27,14 @@
 - Space : Jump (Player/Jump)
 
 ## Media
-- Gameplay Video ![](https://www.youtube.com/watch?v=VIDEO_ID)
-- 점프 차단 ![](Sample-Scenes/images/blockjump.gif)
-- 이동 차단 ![](Sample-Scenes/images/blockmove.gif)
-- 이속 변경 ![](Sample-Scenes/images/movespeed.gif)
+- Gameplay Video 
+![](https://www.youtube.com/watch?v=VIDEO_ID)
+- 점프 차단 
+![](Sample-Scenes/images/blockjump.gif)
+- 이동 차단 
+![](Sample-Scenes/images/blockmove.gif)
+- 이속 변경 
+![](Sample-Scenes/images/movespeed.gif)
 
 
 
