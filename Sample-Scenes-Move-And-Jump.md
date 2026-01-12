@@ -28,7 +28,7 @@
 
 ## Media
 - Gameplay Video 
-  - ![](https://youtu.be/bm0cqBL6IO0)
+  - [![Gameplay Video](https://img.youtube.com/vi/bm0cqBL6IO0/0.jpg)](https://youtu.be/bm0cqBL6IO0)
 
 - 점프 차단
   - ![](Sample-Scenes/images/blockjump.gif)
