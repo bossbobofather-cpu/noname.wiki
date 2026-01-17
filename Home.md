@@ -8,7 +8,7 @@ UnrealEngine 의 GAS(GameAbilitySystem)을 Unity 버전으로 구현한 플러�
 - [시작하기](Getting-Started)
 - [GameAbilitySystem 플러그인](GameAbilitySystem-Plugin)
 - [샘플 씬](Sample-Scenes)
-- [문서](https://bossbobofather-cpu.github.io/Noname/docs/index.html)
+- [API](https://bossbobofather-cpu.github.io/Noname/docs/index.html)
 
 ## 주요 구성
 - Unity 프로젝트: `Noname/`
