@@ -1,5 +1,0 @@
-* [Home](Home)
-* [GameAbilitySystem 플러그인](GameAbilitySystem-Plugin)
-* [시작하기](Getting-Started)
-* [Sample Scenes](Sample-Scene)
-* [MergeGame Scene](MergeGame-Scene)
