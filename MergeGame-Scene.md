@@ -23,7 +23,7 @@
 - Scene: `Noname/Assets/Scenes/MergeGame.unity`
 
 ## Media
-- ![![Gameplay Video]](https://youtu.be/4lewfMLXdOE)
+- [Gameplay Video](https://youtu.be/4lewfMLXdOE)
 
 
 ## Known Issues

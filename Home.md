@@ -7,7 +7,7 @@ Unreal GAS(Gameplay Ability System)를 Unity에 맞춰 구성한 플러그인과
 ## 빠른 링크
 - [시작하기](Getting-Started)
 - [GameAbilitySystem 플러그인](GameAbilitySystem-Plugin)
-- [샘플](Sample-Scenes)
+- [샘플](Sample-Scene)
 - [실전-1-](MergeGame-Scene)
 - [API](https://bossbobofather-cpu.github.io/Noname/docs/index.html)
 
