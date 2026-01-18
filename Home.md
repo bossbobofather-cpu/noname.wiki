@@ -7,8 +7,8 @@ Unreal GAS(Gameplay Ability System)를 Unity에 맞춰 구성한 플러그인과
 ## 빠른 링크
 - [시작하기](Getting-Started)
 - [GameAbilitySystem 플러그인](GameAbilitySystem-Plugin)
-- [샘플 프로젝트](프로젝트 1 - Sample)
-- [머지게임 프로젝트](프로젝트 2 - Merge Game)
+- [샘플 프로젝트](1.Sample)
+- [머지게임 프로젝트](2.MergeGame)
 - [API](https://bossbobofather-cpu.github.io/Noname/docs/index.html)
 
 ## 주요 구성
