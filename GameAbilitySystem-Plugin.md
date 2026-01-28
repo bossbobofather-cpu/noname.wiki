@@ -58,3 +58,25 @@ abilitySystemComponent.HandleGameplayEvent(eventData);
 ## 참고 사항
 - 태그 드롭다운은 `GameplayTagRegistry`가 있을 때만 표시됩니다.
 - DebugTool은 플러그인 런타임에 포함되어 있어 다른 프로젝트에서도 재사용 가능합니다.
+
+## 샘플
+
+### Overview
+- 어빌리티 단위 테스트 환경과 사용 예시를 제공합니다.
+
+### Debug UI Panel
+- ![Debug UI Panel](Sample-Scenes/images/DebugUIPannel.png)
+- F1 키 : Debug UI Panel On/Off 토글
+- 1 : 구현 된 Ability 목록. 클릭으로 장착/해제 토글
+- 2 : 구현 된 Effect 목록. 클릭으로 효과 부여
+- 3 : 현재 적용 중인 효과. 클릭으로 해제
+- 4 : 대상에게 현재 부여된 태그 목록
+- 5 : 대상의 속성 값으로써, Base/Current 값을 확인
+- 6 : 마우스 오버로 확인 할 수 있는 정보 툴팁
+
+### Media
+- 게임플레이 비디오
+- [![Gameplay Video](Sample-Scenes/images/Sampe_Thumbnail.png)](https://youtu.be/4lewfMLXdOE)
+
+### Known Issues
+- 현재 없음
