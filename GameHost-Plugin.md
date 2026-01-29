@@ -12,7 +12,24 @@ GameHost는 멀티스레드 시뮬레이션과 CQRS 패턴을 기반으로, 호�
 | `GameCommandResultBase` | 커맨드 결과 베이스 |
 | `GameEventBase` | 이벤트 베이스 |
 | `GameSnapshotBase` | 스냅샷 베이스 |
-| `IHostCommandBus<TCommand, TResult, TEvent>` | View가 접근하는 커맨드 버스 인터페이스 |
+| `IHostCommandBus<TCommand, TResult, TEvent, TSnapshot>` | View가 접근하는 커맨드 버스 인터페이스 |
+
+## 폴더 구조
+```
+Runtime/
+├── Application/   # 호스트 실행/루프/이벤트 버스/디스패치
+└── Domain/        # 커맨드/이벤트/스냅샷 타입 정의
+```
+
+## Application 폴더
+- `GameHostBase` : 호스트 시뮬레이션 루프와 큐 처리
+- 결과/이벤트 디스패치 및 스냅샷 캐시 관리
+- 스레드 안전성과 메인 스레드 디스패치 흐름 제공
+
+## Domain 폴더
+- CQRS 메시지 베이스 타입 정의
+- 스냅샷/이벤트/커맨드 공용 계약 제공
+- Host와 View 간 타입 안전성 보장
 
 ## 기본 흐름
 1. Host 인스턴스를 생성하고 `StartSimulation()`을 호출합니다.
@@ -20,16 +37,7 @@ GameHost는 멀티스레드 시뮬레이션과 CQRS 패턴을 기반으로, 호�
 3. Host는 Result/Event를 큐에 쌓고, 메인 스레드에서 `FlushEvents()`로 디스패치합니다.
 4. 필요 시 `BuildSnapshot()`으로 상태 스냅샷을 생성합니다.
 
-## 설계 포인트
-- 메인 스레드 안전성: 이벤트 발행은 큐에 적재 후 메인 스레드에서 처리
-- 스냅샷 불변성: 생성 시점 데이터를 복사해서 전달
-- 모듈 수명주기 분리: Host 내부 로직과 View 로직 분리
-
-## 사용 예시 (개념)
-```csharp
-host.StartSimulation();
-bus.SendCommand(new JoinCommand(userId));
-
-// Unity Update
-host.FlushEvents();
-```
+## 특징
+- 스레드 안전 설계 (Queue + lock)
+- Unity 의존성 없음
+- Host/Client 분리 구조에 최적화
