@@ -4,6 +4,8 @@
 GameAbilitySystem은 능력(Ability), 태그(Tag), 이벤트(Event), 효과(Effect)를 기반으로 능력을 활성화하는 경량 시스템입니다.
 GAS의 핵심 개념을 단순화해서 Unity 프로젝트에 바로 적용할 수 있도록 구성했습니다.
 
+[게임플레이 어빌리티 시스템](https://dev.epicgames.com/documentation/ko-kr/unreal-engine/gameplay-ability-system-for-unreal-engine)
+
 ## 설계 포인트
 - 태그 기반 활성화/차단: Ability/Effect 모두 Tag 조건으로 제어
 - Config 중심 설계: ScriptableObject로 재사용 가능한 설정 구성
